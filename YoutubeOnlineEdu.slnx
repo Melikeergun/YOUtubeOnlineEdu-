@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OnlineEdu.Business/OnlineEdu.Business.csproj" />
+  <Project Path="OnlineEdu.DataAccess/OnlineEdu.DataAccess.csproj" />
+  <Project Path="OnlineEdu.DTO/OnlineEdu.DTO.csproj" />
+  <Project Path="OnlineEdu.Entitiy/OnlineEdu.Entitiy.csproj" />
+  <Project Path="OnlineEdu.WebUI/OnlineEdu.WebUI.csproj" />
+  <Project Path="OnlineEduAPI/OnlineEduAPI.csproj" />
+  <Project Path="YoutubeOnlineEdu/YoutubeOnlineEdu.vcxproj" Id="7dd0af92-2cd3-4a55-90bd-9e2b42eaa1d0" />
+</Solution>

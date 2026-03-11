@@ -1,0 +1,134 @@
+/* Admin Panel Basic Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+}
+
+#main-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Topbar */
+.topbar {
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    height: 64px;
+}
+
+.navbar-header {
+    padding: 10px 20px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Sidebar */
+.left-sidebar {
+    width: 250px;
+    background: #2c3e50;
+    position: fixed;
+    height: 100vh;
+    top: 64px;
+    left: 0;
+    overflow-y: auto;
+}
+
+.sidebar-nav {
+    padding: 20px 0;
+}
+
+#sidebarnav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-item {
+    margin: 5px 0;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 12px 20px;
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.sidebar-link:hover {
+    background: #34495e;
+    color: #fff;
+}
+
+.sidebar-link i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+/* Page Wrapper */
+.page-wrapper {
+    margin-left: 250px;
+    margin-top: 64px;
+    width: calc(100% - 250px);
+    min-height: calc(100vh - 64px);
+}
+
+/* Breadcrumb */
+.page-breadcrumb {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+
+.page-title {
+    margin: 0;
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+/* Container */
+.container-fluid {
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background: #fff;
+    padding: 15px;
+    margin-top: auto;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Preloader */
+.preloader {
+    display: none;
+}
+
+/* Cards */
+.card {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #7f8c8d;
+    line-height: 1.6;
+}
